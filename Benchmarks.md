@@ -1,4 +1,4 @@
-This page is just here to keep benchmarks results somewhere. It is probably a good idea to move to pointers, as this will make it easier to make the Next function only update areas that have been changed.
+This page is just here to keep benchmarks results somewhere.
 
 ### Initial results, right after benchmarks were added.
 
