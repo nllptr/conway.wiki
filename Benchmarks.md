@@ -1,4 +1,4 @@
-This page is just here to keep benchmarks results somewhere.
+This page is just here to keep benchmarks results somewhere. The Next function should be called more often, so there is some performance gain. Probably not worth the effort at this stage though. Lesson learned; don't optimize until you have to.
 
 ### Initial results, right after benchmarks were added.
 
